@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: maidan-3d-multiplayer
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npx tsx server.ts
+    envVars:
+      - key: NODE_ENV
+        value: production

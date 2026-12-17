@@ -1,0 +1,6 @@
+{
+  "name": "ميدان 3D | منصة ألعاب جماعية أونلاين",
+  "description": "منصة ألعاب جماعية ثلاثية الأبعاد أونلاين تضم 9 ألعاب WebGL تفاعلية و30 لعبة جاسوس وتخمين مع شات صوتي وتغيير الصوت.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
